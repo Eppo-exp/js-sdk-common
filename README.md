@@ -31,7 +31,7 @@ Add the following line to your `jest.config.js` file:
 It may be useful to install the local version of this package as you develop the client SDK or Node SDK.
 This can be done in two steps:
 1. Open the directory with the client SDK you want to add this library to, and run `make prepare`
-2. Add the local version of this library to the SDK you are developing by running `yarn add --force file:../js-client-sdk-common` (this assumes both repositories were cloned into the same directory)
+2. Add the local version of this library to the SDK you are developing by running `yarn add --force file:../js-sdk-common` (this assumes both repositories were cloned into the same directory)
 
 ### Publishing Releases
 
@@ -50,6 +50,10 @@ When publishing releases, the following rules apply:
 **Note**: The release will not be published if:
 - A pre-release is marked as "latest"
 - A pre-release label is used without checking "Set as pre-release"
+
+The publish workflow uses [npm trusted publishing](https://docs.npmjs.com/trusted-publishers) (OpenID Connect), so it needs no npm token.
+The trusted publisher on npmjs.com must name the `Eppo-exp/js-sdk-common` repository and the `publish.yml` workflow, and it must allow `npm publish`.
+If you rename either one, update that setting first. Also keep `repository.url` in `package.json` equal to this repository.
 
 ## Tools
 
