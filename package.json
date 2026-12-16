@@ -33,14 +33,14 @@
   "jsdelivr": "dist/eppo-sdk.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Eppo-exp/js-client-sdk-common.git"
+    "url": "git+https://github.com/Eppo-exp/js-sdk-common.git"
   },
   "author": "",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Eppo-exp/js-client-sdk-common/issues"
+    "url": "https://github.com/Eppo-exp/js-sdk-common/issues"
   },
-  "homepage": "https://github.com/Eppo-exp/js-client-sdk-common#readme",
+  "homepage": "https://github.com/Eppo-exp/js-sdk-common#readme",
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/js-base64": "^3.3.1",
